@@ -12,14 +12,12 @@ h1 {
     text-align: center;
 }
 
-tr {
-    margin: 0.5rem;
-    padding: 0.35rem;
-}
+
 
 th {
     text-align: center;
-    background-color: #8ECFC8;
+    background-image: linear-gradient(to bottom, #f5f7fa, #e6e9ed);
+    border-bottom: 3px solid #967adc;
 }
 
 td {
@@ -27,23 +25,26 @@ td {
     margin: 1.5rem;
 }
 
+td, th {
+  padding: 12px 20px;
+}
+
 table {
   border: 0;
   border-collapse: collapse;
   margin: 1.5rem auto;
-  padding: 0.5rem;
 }
 
 tr[class~="read"] {
-  background-image: linear-gradient(135deg, #d7efea, #c2e4de);
+  background-image: linear-gradient(to bottom, #48cfad, #37bc9b);
 }
 
 tr[class~="to-read"] {
-  background-image: linear-gradient(135deg, #b8c7e0, #a3b8d8);
+  background-image: linear-gradient(to bottom, #5d9cec, #4a89dc);
 }
 
 tr[class~="in-progress"] {
-  background-image: linear-gradient(135deg, #f2c6a0, #eab78c);
+  background-image: linear-gradient(135deg, #ed5565, #da4453);
 }
 
 span[class~="status"] {
@@ -54,18 +55,18 @@ span[class~="status"] {
 
 tr.to-read span[class~="status"] {
   border: 1px solid #1e293b;
-  background-image: linear-gradient(to bottom, #E6EEF8, #D8E4F3);
+  background-image: linear-gradient(to bottom, #4fc1e9, #3bafda);
   
 }
 
 tr.read span[class~="status"] {
   border: 1px solid #1e293b;
-  background-image: linear-gradient(to bottom, #A8DCD6, #8ECFC8);
+  background-image: linear-gradient(to bottom, #a0d468, #8cc152);
 }
 
 tr.in-progress span[class~="status"] {
   border: 1px solid #1e293b;
-  background-image: linear-gradient(to bottom, #F8E8D8, #F3DBC4);
+  background-image: linear-gradient(to bottom, #fc6e51, #e9573f);
 }
 
 span[class~="status"], span[class^="rate"] {
@@ -80,22 +81,24 @@ span[class^="rate"] > span {
     margin: 0.5rem;
     width: 15px;
     height: 15px;
-    background-color: grey;
+    background-color: #e6e9ed;
 }
 
 span[class*="one"] span:first-of-type {
-  background-image: linear-gradient(135deg, #A3B8D8, #6C8EBF);
+  background-image: linear-gradient(135deg, #ffce54, #f6bb42);
 }
 
 span[class*="two"] span:nth-of-type(1),
 span[class*="two"] span:nth-of-type(2) {
-  background-image: linear-gradient(135deg, #B8C7E0, #6C8EBF);
+  background-image: linear-gradient(135deg, #ffce54, #f6bb42);
 }
 
 span[class*="three"] span {
-    background-image: linear-gradient(135deg, #B8C7E0, #6C8EBF);
+    background-image: linear-gradient(135deg, #ffce54, #f6bb42);
 }
 
 span {
   display: inline-block;
 }
+
+/*  */
